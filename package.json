@@ -1,6 +1,6 @@
 {
   "name": "@postcli/hackernews",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "HackerNews plugin for PostCLI - browse stories, submit posts, comment, and upvote from the terminal",
   "type": "module",
   "license": "AGPL-3.0-only",
